@@ -1,0 +1,23 @@
+DMITRY EREMIN (BURGER)
+Designer · Digital products, interfaces & visual design
+
+I design clear, usable interfaces for digital products and services. My work includes product and UI/UX design, user flows, responsive layouts, visual systems, interactive prototypes and developer handoff. Selected projects include a B2B portal, education and wellbeing products, the Olga Telegram Mini App prototype, web experiences, 3D scenes, graphic design and print. I also understand front-end implementation with React, Vue and JavaScript, which helps me design realistic interactions and collaborate closely with developers.
+
+Focus: product design · UI/UX · web design · prototyping · design systems · responsive design · 3D and visual design
+Tools and technical context: Figma · React · Vue · JavaScript · Three.js
+
+Selected work: https://228burger228.github.io/burgerportfolio2.0/
+Telegram: @aimovl
+
+---
+
+ДМИТРИЙ ЕРЁМИН (БУРГЕР)
+Дизайнер · цифровые продукты, интерфейсы и визуальный дизайн
+
+Проектирую понятные и удобные интерфейсы для цифровых продуктов и сервисов. Работаю с пользовательскими сценариями, UI/UX, адаптивными макетами, визуальными системами, интерактивными прототипами и передачей дизайна в разработку. Среди проектов — B2B-портал, продукты в сферах образования и здоровья, прототип мини-апки Telegram-бота Ольги, веб-проекты, 3D-сцены, графический дизайн и печатные материалы. Понимание React, Vue и JavaScript помогает проектировать реалистичные взаимодействия и тесно работать с разработчиками.
+
+Основные направления: продуктовый дизайн · UI/UX · веб-дизайн · прототипирование · дизайн-системы · адаптивный дизайн · 3D и визуальный дизайн
+Инструменты и технический контекст: Figma · React · Vue · JavaScript · Three.js
+
+Портфолио: https://228burger228.github.io/burgerportfolio2.0/
+Telegram: @aimovl
