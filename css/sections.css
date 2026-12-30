@@ -1229,8 +1229,15 @@
   }
 
   @media (max-width: 440px) {
-    .header-actions .pill-btn--copy {
+    .header-actions .pill-btn--copy,
+    .header-actions [data-copy] {
       display: none;
+    }
+    .search-kbd {
+      display: none;
+    }
+    .search-input {
+      padding-inline: 14px;
     }
     .hero-display {
       font-size: 27px;
