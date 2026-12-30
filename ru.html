@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Дмитрий Еремин (Бургер) — Design Engineer &amp; Product Designer · Портфолио</title>
+  <meta name="description" content="Портфолио Еремина Дмитрия (Бургер) — Product Designer &amp; Design Engineer из Москвы. Проектирование интерфейсов в Figma, быстрые веб-сервисы на React / Vue / Vanilla JS, 3D WebGL и Telegram AI-боты." />
+  <meta name="keywords" content="Еремин Дмитрий, Дмитрий Еремин портфолио, Дмитрий Бургер, Design Engineer, Product Designer, UI/UX Figma, разработка сайтов Москва, React 19, Vue 3, Three.js" />
+  <meta name="author" content="Дмитрий Еремин (Бургер)" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="yandex-verification" content="289443dbd1069f81" />
+  <link rel="canonical" href="https://burger-portfolio.netlify.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Дмитрий Еремин — Design Engineer &amp; Product Designer" />
+  <meta property="og:description" content="Сайты, веб-продукты, дизайн-системы и 3D-спецпроекты на чистом коде." />
+  <meta property="og:image" content="https://burger-portfolio.netlify.app/assets/img/Porfolscr.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Дмитрий Еремин",
+        "alternateName": ["Еремин Дмитрий", "Дмитрий Бургер", "Burger"],
+        "jobTitle": "Product Designer & Design Engineer",
+        "url": "https://burger-portfolio.netlify.app/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Москва", "addressCountry": "RU" },
+        "sameAs": ["https://github.com/228burger228", "https://t.me/aimovl"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Еремин Дмитрий — Портфолио",
+        "url": "https://burger-portfolio.netlify.app/",
+        "inLanguage": "ru"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к контенту</a>
+
+  <!-- ═══ HEADER (Two-Tier Editorial Utility Bar) ═══ -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-row-main">
+        <a href="#hero" class="brand" aria-label="Дмитрий Еремин — В начало">
+          <span class="brand-mark" aria-hidden="true">DE®</span>
+          <span>Дмитрий Еремин</span>
+        </a>
+
+        <nav aria-label="Основная навигация">
+          <ul class="nav-list" id="nav-list" data-open="false">
+            <li><a href="#cases" class="nav-link"><span class="nav-link-idx">01</span>Избранное</a></li>
+            <li><a href="ru-works.html" class="nav-link"><span class="nav-link-idx">02</span>Все работы</a></li>
+            <li><a href="#approach" class="nav-link"><span class="nav-link-idx">03</span>Подход</a></li>
+            <li><a href="#formats" class="nav-link"><span class="nav-link-idx">04</span>Услуги</a></li>
+            <li><a href="#contact" class="nav-link"><span class="nav-link-idx">05</span>Контакт</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="pill-btn" data-copy="@aimovl" data-toast="Telegram @aimovl скопирован" aria-label="Скопировать Telegram @aimovl">
+            <span>@aimovl</span>
+          </button>
+          <a href="https://t.me/aimovl" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--solid pill-btn--tg">
+            <span>Telegram ↗</span>
+          </a>
+          <a class="pill-btn language-switch" href="index.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Переключить тему"></button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="nav-list">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══ 1. HERO COVER ═══ -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-canvas">
+          <div>
+            <p class="hero-kicker">Еремин Дмитрий (Burger) · Портфолио 2026</p>
+            <h1 id="hero-title" class="hero-display">
+              Design
+              <span class="hero-display-stroke">Engineer</span>
+            </h1>
+            <p class="hero-lead">
+              Проектирую интерфейсы в Figma и доводжу до чистого кода на React 19, Vue 3 и Vanilla JS — без шаблонов, тормозов и разрыва между макетом и продакшеном.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#cases" class="btn btn-accent">Смотреть кейсы ↓</a>
+              <a href="https://228burger228.github.io/Game-portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">3D-портфолио: полёт на вертолёте ↗</a>
+            </div>
+          </div>
+
+          <div class="hero-portrait-frame">
+            <div class="hero-portrait-box">
+              <img src="assets/img/hero-portrait.webp" width="800" height="1000" alt="Дмитрий Еремин на World Public Assembly — Product Designer и Design Engineer" class="hero-portrait-img" fetchpriority="high" decoding="async" />
+            </div>
+            <a href="works.html" class="stamp-badge hero-portrait-stamp" aria-label="Ко всем работам">
+              <span class="stamp-ring" aria-hidden="true"></span>
+              <span class="stamp-badge-text">Work<br>2026 ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3-Column Capabilities Matrix (sokolovski.pro style) -->
+        <div class="hero-matrix">
+          <div>
+            <span class="matrix-label">Что делаю</span>
+            <p class="matrix-value">Веб-сервисы и сайты, 3D-сцены в браузере, Telegram-боты с ИИ</p>
+          </div>
+          <div>
+            <span class="matrix-label">Инструменты</span>
+            <p class="matrix-value">Figma · React 19 · Vue 3 · Vanilla JS · Three.js · Cloudflare</p>
+          </div>
+          <div>
+            <span class="matrix-label">Под ключ</span>
+            <p class="matrix-value">Быстрая загрузка, удобный адаптив и полная передача прав на код</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 2. FRAGMENTS MOSAIC (sokolovski.pro instant visual wall) ═══ -->
+    <section class="fragments-sec" aria-label="Фрагменты интерфейсов и графики">
+      <div class="container">
+        <div class="fragments-head">
+          <span>Fragments / Быстрый визуальный обзор</span>
+          <span class="fragments-count">12 экранов · клик для увеличения</span>
+        </div>
+        <div class="fragments-grid" id="fragments-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══ 3. SELECTED CASES INDEX (Lucas Berghoef Case:N split architecture) ═══ -->
+    <section id="cases" class="sec" aria-labelledby="cases-title">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">01 / Избранные проекты</span>
+            <h2 id="cases-title" class="sec-title">Кейсы в продакшене</h2>
+          </div>
+          <p class="sec-note">Реальные коммерческие, продуктовые и 3D-разработки с измеримым результатом.</p>
+        </div>
+
+        <div class="cases-controls">
+          <div class="filter-bar" role="tablist" aria-label="Фильтр кейсов">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Все</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Веб-продукты</button>
+            <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false">UI/UX &amp; Figma</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">3D &amp; AI</button>
+            <button type="button" class="filter-btn" data-filter="print" role="tab" aria-selected="false">Графика &amp; Print</button>
+          </div>
+
+          <search class="search-wrap">
+            <input type="search" id="case-search" class="search-input" placeholder="Поиск по стеку или задаче..." aria-label="Поиск по кейсам" />
+            <span class="search-kbd" aria-hidden="true">Ctrl+K</span>
+          </search>
+        </div>
+
+        <!-- BENTO SHOWCASE (Flagship + Browser & iPhone Mockups) -->
+        <div class="bento-showcase" id="bento-showcase">
+
+          <!-- CASE:01 Flagship -->
+          <article class="bento-card bento-hero" data-cat="web ui">
+            <div class="bento-info">
+              <div class="case-badges">
+                <span class="case-tag">Флагман · 2025</span>
+                <span class="case-tag">B2B Портал</span>
+                <span class="case-tag">Figma</span>
+              </div>
+              <h3 class="bento-title">HgStroy — Корпоративный B2B-портал</h3>
+              <p class="case-summary">Полная переработка сайта строительной компании: дизайн-система, формы расчёта сметы и быстрая мобильная версия.</p>
+              <p class="case-result">Итог: быстрая загрузка, рост мобильных заявок и благодарственное письмо гендиректора.</p>
+              <div class="device-toggle" data-target="bento-flagship-frame" role="group" aria-label="Режим превью HgStroy">
+                <button type="button" class="device-toggle-btn" data-device="desktop" aria-pressed="true">Desktop</button>
+                <button type="button" class="device-toggle-btn" data-device="mobile" aria-pressed="false">Mobile</button>
+              </div>
+              <div class="case-links">
+                <a href="https://smr.hgstroy.ru/index.html" target="_blank" rel="noopener noreferrer" class="case-link">Открыть сайт ↗</a>
+                <button type="button" class="case-link" data-preview="assets/img/hgstroyblag.webp" data-preview-fallback="assets/img/hgstroyblag.png" data-preview-title="Благодарственное письмо — ООО «Хаус Гард»">Письмо гендиректора</button>
+              </div>
+            </div>
+            <div class="browser-stage">
+              <div class="browser-frame" id="bento-flagship-frame">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <span class="browser-url">smr.hgstroy.ru</span>
+                </div>
+                <button type="button" class="browser-frame-btn" data-preview="assets/img/hgstroy.webp" data-preview-title="HgStroy — Корпоративный портал" aria-label="Увеличить скриншот HgStroy">
+                  <img src="assets/img/hgstroy.webp" width="1400" height="725" alt="HgStroy — корпоративный сайт" loading="lazy" decoding="async" />
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE:02 Cottages (Browser Frame) -->
+          <article class="bento-card bento-wide" data-cat="web ui">
+            <div class="bento-info">
+              <div class="case-badges">
+                <span class="case-tag">React 19</span>
+                <span class="case-tag">Figma</span>
+                <span class="case-tag">Архитектура</span>
+              </div>
+              <h3 class="bento-title">Да — Загородные коттеджи под ключ</h3>
+              <p class="case-summary">Перенос дизайн-системы строительства каменных резиденций из Figma в код с поэтапной дорожной картой 01–04 и живыми формами.</p>
+              <div class="case-links">
+                <a href="https://228burger228.github.io/cottedj/" target="_blank" rel="noopener noreferrer" class="case-link">Открыть сайт ↗</a>
+                <a href="https://github.com/228burger228/cottedj" target="_blank" rel="noopener noreferrer" class="case-link">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                <span class="browser-url">228burger228.github.io/cottedj</span>
+              </div>
+              <button type="button" class="browser-frame-btn" data-preview="assets/img/cottedj.webp" data-preview-title="Да — Архитектура &amp; Дом" aria-label="Увеличить скриншот Да — Архитектура и Дом">
+                <img src="assets/img/cottedj.webp" width="1024" height="655" alt="Да — Архитектура и Дом" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+          <!-- CASE:03 Ainala (True iPhone Mockup without cropping) -->
+          <article class="bento-card bento-phone" data-cat="web">
+            <div class="bento-info">
+              <div class="case-badges">
+                <span class="case-tag">MedTech</span>
+                <span class="case-tag">React 18</span>
+                <span class="case-tag">PDF-отчёт</span>
+              </div>
+              <h3 class="bento-title">Ainala — ЛФК-трекер</h3>
+              <p class="case-summary">Веб-сервис безопасного восстановления: шаги упражнений, дневник боли и выгрузка отчёта врачу с телефона.</p>
+              <div class="case-links">
+                <a href="https://ainala.net/docs/index.html" target="_blank" rel="noopener noreferrer" class="case-link">Открыть сайт ↗</a>
+                <a href="https://ainala.net" target="_blank" rel="noopener noreferrer" class="case-link">ainala.net ↗</a>
+              </div>
+            </div>
+            <div class="phone-stage">
+              <button type="button" class="iphone-frame" data-preview="assets/img/ainala.webp" data-preview-title="Ainala — Платформа восстановления" aria-label="Увеличить экран Ainala">
+                <img src="assets/img/ainala.webp" width="439" height="875" alt="Ainala Rehab в смартфоне" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <span class="cases-sub-label" id="cases-sub-label">Другие избранные направления</span>
+
+        <div class="cases-list" id="cases-list">
+
+          <!-- CASE:04 -->
+          <article class="case-row" data-cat="web ui">
+            <div class="case-num-col">
+              <span class="case-index">CASE:04</span>
+              <span class="case-year">2026</span>
+            </div>
+            <div class="case-info">
+              <div class="case-badges">
+                <span class="case-tag">React 19</span>
+                <span class="case-tag">Figma</span>
+                <span class="case-tag">B2B Каталог</span>
+              </div>
+              <h3 class="case-title">Алекспром — Промышленный холод</h3>
+              <p class="case-summary">Витрина оборудования с подбором под реальную нагрузку кухни, карточками характеристик и формами захвата заявок.</p>
+              <p class="case-result">Итог: быстрый подбор модели и расчёт комплектации за 1 минуту.</p>
+              <span class="case-meta-line">Роль: Product Designer &amp; Frontend</span>
+              <div class="case-links">
+                <a href="https://228burger228.github.io/Frost/docs/" target="_blank" rel="noopener noreferrer" class="case-link">Открыть сайт ↗</a>
+                <a href="https://github.com/228burger228/Frost" target="_blank" rel="noopener noreferrer" class="case-link">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="case-media">
+               
+                <img src="assets/img/frosTscrin.webp" width="1024" height="600" alt="Алекспром — каталог оборудования" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+          <!-- CASE:05 -->
+          <article class="case-row" data-cat="web ui">
+            <div class="case-num-col">
+              <span class="case-index">CASE:05</span>
+              <span class="case-year">2026</span>
+            </div>
+            <div class="case-info">
+              <div class="case-badges">
+                <span class="case-tag">React 19</span>
+                <span class="case-tag">EdTech</span>
+                <span class="case-tag">Фильтры</span>
+              </div>
+              <h3 class="case-title">Maybe abroad? / EuroPath — Вузы Европы</h3>
+              <p class="case-summary">Интерактивный агрегатор 30+ университетов и программ 13 стран ЕС с калькулятором стоимости жизни и тестом подбора.</p>
+              <p class="case-result">Итог: понятный маршрут поступления без посредников за 3 минуты.</p>
+              <span class="case-meta-line">Роль: Frontend Architect &amp; UI</span>
+              <div class="case-links">
+                <a href="https://228burger228.github.io/school-333/docs/index.html" target="_blank" rel="noopener noreferrer" class="case-link">Открыть сайт ↗</a>
+                <a href="https://github.com/228burger228/school-333" target="_blank" rel="noopener noreferrer" class="case-link">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="case-media">
+              <button type="button" class="case-media-btn" data-preview="assets/img/europath.webp" data-preview-title="Maybe abroad? / EuroPath — Вузы Европы" aria-label="Увеличить скриншот EuroPath">
+                <img src="assets/img/europath.webp" width="1024" height="520" alt="EuroPath — навигатор высшего образования" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+          <!-- CASE:06 -->
+          <article class="case-row" data-cat="web ui">
+            <div class="case-num-col">
+              <span class="case-index">CASE:06</span>
+              <span class="case-year">2026</span>
+            </div>
+            <div class="case-info">
+              <div class="case-badges">
+                <span class="case-tag">HTML5 / Vanilla JS</span>
+                <span class="case-tag">UI-книга</span>
+                <span class="case-tag">TTS Озвучка</span>
+              </div>
+              <h3 class="case-title">Warpath Устав — Интерактивный справочник</h3>
+              <p class="case-summary">Цифровой тактический устав в формате разворота книги: 14 глав и 30+ страниц, живой поиск, калькулятор характеристик, конструктор тикетов и голосовая озвучка страниц.</p>
+              <p class="case-result">Итог: быстрая навигация, учёт прогресса изучения и полная адаптивность на телефонах.</p>
+              <span class="case-meta-line">Роль: Product Designer &amp; Frontend</span>
+              <div class="case-links">
+                <a href="https://228burger228.github.io/warpathGideVibe/#page=4" target="_blank" rel="noopener noreferrer" class="case-link">Открыть устав ↗</a>
+                <a href="https://github.com/228burger228/warpathGideVibe" target="_blank" rel="noopener noreferrer" class="case-link">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="case-media">
+              <button type="button" class="case-media-btn" data-preview="assets/img/warpathguide.webp" data-preview-title="Warpath Устав — Интерактивный справочник" aria-label="Увеличить скриншот Warpath Устав">
+                <img src="assets/img/warpathguide.webp" width="1024" height="464" alt="Warpath Устав — интерактивный справочник" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+          <!-- CASE:07 -->
+          <article class="case-row" data-cat="ai web">
+            <div class="case-num-col">
+              <span class="case-index">CASE:07</span>
+              <span class="case-year">2026</span>
+            </div>
+            <div class="case-info">
+              <div class="case-badges">
+                <span class="case-tag">Three.js</span>
+                <span class="case-tag">WebGL</span>
+                <span class="case-tag">60 FPS</span>
+              </div>
+              <h3 class="case-title">3D-портфолио: полёт на вертолёте</h3>
+              <p class="case-summary">Интерактивный 3D-остров на Three.js прямо в браузере: управление вертолётом с клавиатуры, автопилот и 10 стендов с работами.</p>
+              <p class="case-result">Итог: плавная 3D-сцена в 60 кадров без тяжёлых игровых движков.</p>
+              <span class="case-meta-line">Роль: 3D WebGL &amp; Frontend</span>
+              <div class="case-links">
+                <a href="https://228burger228.github.io/Game-portfolio/" target="_blank" rel="noopener noreferrer" class="case-link">Полетать по 3D-портфолио ↗</a>
+              </div>
+            </div>
+            <div class="case-media">
+              <a href="https://228burger228.github.io/Game-portfolio/" target="_blank" rel="noopener noreferrer" class="case-spec-card">
+                <div class="case-spec-head">
+                  <span>WEBGL 2.0 · THREE.JS</span>
+                  <span>● 60.0 FPS</span>
+                </div>
+                <div class="case-spec-main">3D Боевой Вертолёт<br>× 10 станций</div>
+                <div class="case-spec-foot">Открыть 3D-портфолио в браузере ↗</div>
+              </a>
+            </div>
+          </article>
+
+          <!-- CASE:08 -->
+          <article class="case-row" data-cat="print">
+            <div class="case-num-col">
+              <span class="case-index">CASE:08</span>
+              <span class="case-year">2026</span>
+            </div>
+            <div class="case-info">
+              <div class="case-badges">
+                <span class="case-tag">Полиграфия</span>
+                <span class="case-tag">Illustrator 2026</span>
+                <span class="case-tag">7 работ в галерее</span>
+              </div>
+              <h3 class="case-title">Графика, мерч, моддинг и 3D BIM</h3>
+              <p class="case-summary">Плакат HPY NEW YER, чертежи винилографии ПК (300×470 мм), тиражные магниты Warpath, мерч 100% BOYS и 3D-моделирование РГБ.</p>
+              <p class="case-result">Итог: точный перенос макетов на физические носители (печать, шелкография, плоттер).</p>
+              <span class="case-meta-line">Роль: Print, Prepress &amp; 3D Designer</span>
+              <div class="case-links">
+                <button type="button" class="case-link" data-gallery="print" data-gallery-index="0" data-gallery-title="Графика, мерч, моддинг и 3D BIM">Листать все 7 работ ↗</button>
+                <button type="button" class="case-link" data-gallery="print" data-gallery-index="1" data-gallery-title="Графика, мерч, моддинг и 3D BIM">Моддинг ПК</button>
+                <button type="button" class="case-link" data-gallery="print" data-gallery-index="3" data-gallery-title="Графика, мерч, моддинг и 3D BIM">3D РГБ</button>
+              </div>
+            </div>
+            <div class="case-media">
+              <button type="button" class="case-media-btn" data-gallery="print" data-gallery-index="0" data-gallery-title="Графика, мерч, моддинг и 3D BIM" aria-label="Открыть галерею графики">
+                <img src="assets/img/poster_newyear.webp" width="724" height="1024" alt="Новогодний плакат HPY NEW YER" loading="lazy" decoding="async" />
+              </button>
+            </div>
+          </article>
+
+        </div>
+        <p id="cases-empty" class="empty-cases" hidden>По этому запросу кейсов не найдено.</p>
+
+        <div class="cases-archive-cta">
+          <div class="cases-archive-copy">
+            <span class="cases-archive-kicker">Полный каталог</span>
+            <span class="cases-archive-title">Все 12+ проектов с подробным разбором, Study Up, ботами и архивом работ</span>
+          </div>
+          <a href="works.html" class="btn btn-accent">Смотреть все работы →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 4. THREE KEY SKILLS TRIAD (sokolovski.pro model) ═══ -->
+    <section id="approach" class="sec" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">02 / Подход и архитектура</span>
+            <h2 id="approach-title" class="sec-title">3 опоры запуска</h2>
+          </div>
+          <p class="sec-note">Закрываю путь от идеи до деплоя в одних руках — или в паре с бэкенд-разработчиком.</p>
+        </div>
+
+        <div class="triad-grid">
+          <article class="triad-cell">
+            <span class="triad-num">01 / ПРОДУКТ</span>
+            <h3 class="triad-title">Понимать, что делать</h3>
+            <p class="triad-desc">Разбираю задачу бизнеса за 5 вопросов и проектирую логику сайта до старта — без 40 страниц скучного ТЗ.</p>
+            <ul class="triad-list">
+              <li>Путь клиента и акценты первого экрана</li>
+              <li>Понятные формы без лишних полей</li>
+              <li>Запуск рабочего проекта за 2–4 недели</li>
+            </ul>
+          </article>
+          <article class="triad-cell">
+            <span class="triad-num">02 / ДИЗАЙН FIGMA</span>
+            <h3 class="triad-title">Знать, как сделать</h3>
+            <p class="triad-desc">Делаю макеты сразу с оглядкой на вёрстку и адаптив — дизайн красиво смотрится и ровно собирается в коде.</p>
+            <ul class="triad-list">
+              <li>Аккуратная сетка от 360px до десктопа</li>
+              <li>Чистая типографика без визуального шума</li>
+              <li>Читаемый шрифт, контраст и навигация</li>
+            </ul>
+          </article>
+          <article class="triad-cell">
+            <span class="triad-num">03 / КОД &amp; ЗАПУСК</span>
+            <h3 class="triad-title">Довести до результата</h3>
+            <p class="triad-desc">Пишу лёгкий быстрый код на React 19, Vue 3 или чистом JS без платных конструкторов и тормозов.</p>
+            <ul class="triad-list">
+              <li>Быстрое открытие страниц на телефоне</li>
+              <li>Подключение домена и поиск Яндекса</li>
+              <li>Весь исходный код на 100% принадлежит вам</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 5. SERVICES & DOCUMENT PROOF ═══ -->
+    <section id="formats" class="sec" aria-labelledby="formats-title">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">03 / Услуги и гарантии</span>
+            <h2 id="formats-title" class="sec-title">Прозрачная вилка</h2>
+          </div>
+          <p class="sec-note">Стоимость и этапы фиксируются до старта. Работаю соло и в тандеме со вторым разработчиком.</p>
+        </div>
+
+        <div class="formats-proof-grid">
+          <div class="formats-table">
+            <div class="format-row">
+              <div>
+                <div class="format-name">Лендинг / Промо-сайт под ключ</div>
+                <div class="format-sub">Figma + чистая верстка + формы + настройка Яндекса</div>
+              </div>
+              <div class="format-price">25 000 – 45 000 ₽</div>
+              <div class="format-time">1–2 недели</div>
+            </div>
+            <div class="format-row">
+              <div>
+                <div class="format-name">Веб-сервис / MVP (React 19 / Vue 3)</div>
+                <div class="format-sub">Дизайн-система, личный кабинет, API (соло или тандем)</div>
+              </div>
+              <div class="format-price">55 000 – 95 000 ₽</div>
+              <div class="format-time">3–4 недели</div>
+            </div>
+            <div class="format-row">
+              <div>
+                <div class="format-name">3D WebGL-спецпроект (Three.js)</div>
+                <div class="format-sub">Интерактивная 3D-сцена 60 FPS + продуктовый UI</div>
+              </div>
+              <div class="format-price">65 000 – 120 000 ₽</div>
+              <div class="format-time">3–5 недель</div>
+            </div>
+            <div class="format-row">
+              <div>
+                <div class="format-name">Telegram-бот / AI-агент на Cloudflare</div>
+                <div class="format-sub">Парсеры, Gemini AI, CRM-уведомления (0 ₽ за сервер)</div>
+              </div>
+              <div class="format-price">30 000 – 60 000 ₽</div>
+              <div class="format-time">1–2 недели</div>
+            </div>
+          </div>
+
+          <aside class="doc-proof-card" aria-label="Отзыв и документ">
+            <div class="doc-proof-head">
+              <span>Подтверждённые отзывы · #01</span>
+              <span class="doc-proof-verified">● Документ</span>
+            </div>
+            <div class="doc-proof-body">
+              <button type="button" class="doc-thumb-btn" data-preview="assets/img/hgstroyblag.webp" data-preview-fallback="assets/img/hgstroyblag.png" data-preview-title="Благодарственное письмо — ООО «Хаус Гард»" aria-label="Увеличить благодарственное письмо">
+                <img src="assets/img/hgstroyblag.webp" width="595" height="843" alt="Скан благодарственного письма ООО Хаус Гард" loading="lazy" decoding="async" />
+              </button>
+              <div class="doc-meta">
+                <h3>ООО «Хаус Гард» (HgStroy)</h3>
+                <blockquote class="doc-quote">«Высокий профессионализм, оперативность и точное соблюдение сроков при обновлении корпоративного портала.»</blockquote>
+                <div class="doc-actions">
+                  <button type="button" class="case-link" data-preview="assets/img/hgstroyblag.webp" data-preview-fallback="assets/img/hgstroyblag.png" data-preview-title="Благодарственное письмо — ООО «Хаус Гард»">Открыть скан</button>
+                  <a href="assets/docs/Благодарственное_письмо_команде_разработки.pdf" target="_blank" rel="noopener noreferrer" class="case-link">PDF ↗</a>
+                </div>
+              </div>
+            </div>
+            <div class="doc-proof-foot">Следующие письма клиентов и кейсы — в <a href="works.html" style="text-decoration: underline;">архиве работ →</a></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 6. FAQ ═══ -->
+    <section class="sec" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">Частые вопросы</span>
+            <h2 id="faq-title" class="sec-title">Коротко по делу</h2>
+          </div>
+        </div>
+
+        <div class="faq-wrap">
+          <details class="faq-row">
+            <summary class="faq-summary"><span>Что если у меня нет готового ТЗ?</span><span class="faq-plus">+</span></summary>
+            <p class="faq-body">Это нормально — писать десятки страниц не нужно. Я поговорю с вами, помогу выявить реальные потребности бизнеса, составлю короткий понятный бриф, соберу логику экранов и интерактивный макет в Figma до написания кода.</p>
+          </details>
+          <details class="faq-row">
+            <summary class="faq-summary"><span>Как фиксируется цена и проходит оплата?</span><span class="faq-plus">+</span></summary>
+            <p class="faq-body">Финальная смета фиксируется до старта. Работа идёт поэтапными спринтами — оплата по готовности каждого этапа.</p>
+          </details>
+          <details class="faq-row">
+            <summary class="faq-summary"><span>Кому принадлежит исходный код сайта?</span><span class="faq-plus">+</span></summary>
+            <p class="faq-body">На 100% вам. Код передаётся на ваш GitHub или хостинг без привязки к Tilda и ежемесячной аренды конструктора.</p>
+          </details>
+          <details class="faq-row">
+            <summary class="faq-summary"><span>Помогаете ли с доменом и индексацией в Яндексе?</span><span class="faq-plus">+</span></summary>
+            <p class="faq-body">Да. Настраиваю домен, HTTPS, Sitemap, Schema.org и Яндекс.Вебмастер при запуске проекта.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 7. CONTACT & EXPRESS BRIEF (Lucas Berghoef style) ═══ -->
+    <section id="contact" class="sec" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="sec-eyebrow">04 / Контакт</span>
+            <h2 id="contact-title" class="contact-display">Обсудим<br>ваш проект</h2>
+            <p class="sec-note" style="margin-bottom: 24px;">Отвечаю лично в течение 1–2 часов. Без менеджеров и агентских наценок.</p>
+
+            <span class="brief-picker-label">1. Выберите тип задачи для быстрого старта:</span>
+            <div class="brief-chips" role="group" aria-label="Тип задачи">
+              <button type="button" class="brief-chip" data-brief="landing">Лендинг</button>
+              <button type="button" class="brief-chip active" data-brief="mvp">MVP / Сервис</button>
+              <button type="button" class="brief-chip" data-brief="webgl">3D WebGL</button>
+              <button type="button" class="brief-chip" data-brief="bot">Telegram AI-бот</button>
+              <button type="button" class="brief-chip" data-brief="design">UI/UX Figma</button>
+            </div>
+
+            <div class="contact-cta-group">
+              <a id="brief-tg-link" href="https://t.me/aimovl" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Написать в Telegram @aimovl ↗</a>
+              <button type="button" id="brief-to-form" class="btn btn-outline">Подставить в форму →</button>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" action="https://formspree.io/f/xlgpeagn" method="POST" aria-labelledby="contact-title">
+            <div>
+              <label for="contact-name" class="field-label">Ваше имя</label>
+              <input type="text" id="contact-name" name="name" class="field-input" placeholder="Иван" autocomplete="name" enterkeyhint="next" required />
+            </div>
+            <div>
+              <label for="contact-email" class="field-label">Ваш email</label>
+              <input type="email" id="contact-email" name="email" class="field-input" placeholder="ivan@company.ru" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required />
+            </div>
+            <div>
+              <label for="contact-message" class="field-label">Задача</label>
+              <textarea id="contact-message" name="message" class="field-input" placeholder="Коротко о цели, сроках или ссылке на текущий сайт..." enterkeyhint="done" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent">Отправить заявку</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>© 2026 Дмитрий Еремин (Бургер)</div>
+        <div>Москва · Удалённо по миру</div>
+        <div class="footer-links">
+          <a href="https://t.me/aimovl" target="_blank" rel="noopener noreferrer">Telegram @aimovl ↗</a>
+          <a href="https://t.me/dmitryB_studio_bot" target="_blank" rel="noopener noreferrer">Бот ↗</a>
+          <a href="https://github.com/228burger228" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+        <a href="#hero" class="case-link">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE <DIALOG> VIEWER (Fragments & Documents) -->
+  <dialog id="viewer-dialog" class="ed-dialog" closedby="any" aria-labelledby="viewer-title">
+    <div class="dialog-surface">
+      <div class="dialog-head">
+        <h2 id="viewer-title" class="dialog-title">Просмотр</h2>
+        <button type="button" id="viewer-close" class="dialog-close" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="dialog-media-wrap">
+        <img id="viewer-img" src="" alt="" decoding="async" />
+      </div>
+      <div class="dialog-foot">
+        <span id="viewer-caption"></span>
+        <div class="dialog-nav">
+          <button type="button" id="viewer-prev" class="dialog-step-btn" aria-label="Предыдущий">‹</button>
+          <span id="viewer-counter" class="mono">1 / 1</span>
+          <button type="button" id="viewer-next" class="dialog-step-btn" aria-label="Следующий">›</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="ed-toast" class="ed-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+
+
