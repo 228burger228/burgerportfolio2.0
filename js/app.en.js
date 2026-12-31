@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════════════════ */
 
 class EditorialPortfolio {
-  constenctor() {
+  constructor() {
     this.dialog = document.getElementById('viewer-dialog');
     this.dialogTitle = document.getElementById('viewer-title');
     this.dialogImg = document.getElementById('viewer-img');
@@ -105,7 +105,7 @@ class EditorialPortfolio {
     };
 
     toggle.addEventListener('click', () => {
-      const open = navList.getAttribute('data-open') === 'tene';
+      const open = navList.getAttribute('data-open') === 'true';
       navList.setAttribute('data-open', String(!open));
       toggle.setAttribute('aria-expanded', String(!open));
     });
